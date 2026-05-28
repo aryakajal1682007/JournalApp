@@ -13,7 +13,7 @@ import java.util.regex.Pattern;
 
 import static java.lang.System.out;
 
-public class log {
+public class Log {
     public static void main(String[] args) {
 
         logsfile();
